@@ -1,6 +1,7 @@
 // Self-assessments: rate yourself 1–5 on each statement. Every result is saved
 // with per-item scores so progress can be compared over time.
-import 'repair_content.dart' show relationshipCheck, relationshipTips;
+import 'repair_content.dart'
+    show relationshipCheck, relationshipTips, steadinessItems, steadinessTips;
 import 'reset_content.dart' show lifeCheck, lifeCheckTips;
 
 class SelfAssessment {
@@ -156,6 +157,9 @@ const selfAssessments = [
   SelfAssessment('sa_communication', 'Repair', 'Communication',
       'Raising issues, listening, apologizing, pausing and repairing.',
       _rateIntro, communicationItems, communicationTips, 'sa_communication_hist'),
+  SelfAssessment('sa_steadiness', 'Repair', 'Steadiness',
+      'Staying calm, not chasing, reliability and keeping your own mood.',
+      _rateIntro, steadinessItems, steadinessTips, 'sa_steadiness_hist'),
   SelfAssessment('sa_speaking', 'Speak', 'Speaking',
       'Clarity, pace, fillers, getting to the point and composure.', _rateIntro,
       speakingItems, speakingTips, 'sa_speaking_hist'),

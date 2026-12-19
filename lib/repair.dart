@@ -14,6 +14,7 @@ import 'repair_content.dart';
 import 'reset.dart' show PlanPage;
 import 'reset_content.dart' show ResetPlan;
 import 'scroll_tabs.dart';
+import 'steady.dart';
 
 const _milestoneKey = 'repair_milestones';
 const _triggerKey = 'repair_triggers';
@@ -40,6 +41,7 @@ class _RepairPageState extends State<RepairPage> {
     'Steps',
     'Reconnect',
     'Trust',
+    'Steady',
     'Test',
   ];
 
@@ -690,6 +692,7 @@ class _RepairPageState extends State<RepairPage> {
                 _stepsTab(),
                 _reconnectTab(),
                 _trustTab(),
+                SteadyTab(prefs: _p!, planCard: _planCard),
                 _quizTab(),
               ]),
       ),

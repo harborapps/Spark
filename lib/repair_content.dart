@@ -397,3 +397,101 @@ const conflictStyleNotes = {
   'p': 'You move toward problems, which shows you care. When you push, the other person may retreat further. Slow down, soften, and give them time to come back.',
   'w': 'You protect the peace by stepping back, which is fine for calming down. Always say when you will come back, then do, so it does not feel like abandonment.',
 };
+
+// ---------- Steady: being safe to be around ----------
+
+const steadyIntro =
+    'When someone pulls back, the urge is to explain, chase and fix. That usually '
+    'reads as pressure. These tools help you get steadier: calm in your body, '
+    'reliable in what you do, and easy to be around.';
+
+const steadyHonestNote =
+    'Do this to become steadier for its own sake, not as a technique to get a '
+    'result. People can feel the difference. No method can control how someone '
+    'else feels or promise they will come back.';
+
+/// Daily practice, about 10 minutes. [title, detail]
+const steadyPractice = [
+  ['Settle first (2 min)', 'Slow breathing until your body calms: in for 4, out for 6.'],
+  ['One reliable action', 'Do one thing you said you would, on time, without being reminded.'],
+  ['One sincere appreciation', 'Notice one specific good thing. Say it only if it’s welcome; otherwise write it down.'],
+  ['Skip one fix-it urge', 'Don’t send the extra text, re-explain, or push for a talk. Let one urge pass.'],
+  ['One line of reflection', 'Write down how you reacted today and what you would keep or change.'],
+];
+
+/// Three fix-it mistakes: [mistake, why it backfires, instead]
+const fixItMistakes = [
+  ['Pushing for a talk on your timeline',
+      'Insisting on resolving it now tells them their pace does not matter.',
+      'Say once that you are ready when they are, then let them choose when.'],
+  ['Over-explaining and over-apologizing',
+      'Long explanations sound like defending yourself, and repeated apologies ask them to comfort you.',
+      'Own it in a sentence or two, then let your actions carry the rest.'],
+  ['Keeping score of your effort',
+      '"I’ve been trying so hard" turns your changes into a bill they owe.',
+      'Keep changing because it is who you want to be, whether or not they notice.'],
+];
+
+/// Before-you-send flags: [regex, label, fix]
+const sendFlags = [
+  [r'\b(always|never)\b', 'Always / never', 'Absolutes start arguments. Describe one moment instead.'],
+  [r'\bwhy (won.?t|don.?t|didn.?t|aren.?t|can.?t|do|did) you\b', 'Accusing question', '"Why won’t you…" sounds like blame. Say what you feel and need.'],
+  [r'\byou (made|make) me\b', 'Blame', 'Own your feeling: "I felt…" instead of "you made me…".'],
+  [r'\bwe need to talk\b', 'Alarm opener', 'This raises worry. Name the topic and ask when suits them.'],
+  [r'\b(please|begging|one more chance|just give me)\b', 'Pleading', 'Pleading adds pressure. State what you’d like once, calmly.'],
+  [r'\b(i.?ve been (trying|so good|doing everything)|after everything)\b', 'Score-keeping', 'Pointing to your effort asks them to pay you back. Leave it out.'],
+  [r'\b(if you don.?t|or else|last chance|i.?ll be done|i.?m done)\b', 'Ultimatum', 'Threats push people away. If it’s a real boundary, say it calmly in person.'],
+  [r'\bsorry\b[^.!?]*\bbut\b', 'Sorry, but', 'A "but" cancels the apology. End the apology at the full stop.'],
+  [r'\b(whatever|fine then|forget it)\b', 'Passive-aggressive', 'Say the real feeling instead.'],
+  [r'([!?]){2,}', 'Heated punctuation', 'Multiple ! or ? read as shouting. One is plenty.'],
+];
+
+/// Context checks: tick if true. Each one adds pressure.
+const sendContext = [
+  'They haven’t replied to my last message yet',
+  'I’m upset, anxious or worked up right now',
+  'I’m mainly hoping this makes them respond',
+  'I’d feel hurt or angry if they don’t answer',
+];
+
+const letGoPlan = ResetPlan('rp_letgo_plan', 'If they need space or said it’s over',
+    'Respecting a no, and taking care of yourself. Go at your own pace.', [
+  PlanSection('Respect it', [
+    'If they asked for space, send one calm message that you will respect it, then stop',
+    'If they said it is over, accept it out loud, even if you disagree',
+    'If they are seeing someone new, step back fully: no competing, checking or interfering',
+  ]),
+  PlanSection('Take care of you', [
+    'Mute or unfollow their accounts so you are not checking',
+    'Tell one or two friends what happened and see them this week',
+    'Keep your daily basics: sleep, food, movement',
+    'Let yourself be sad without needing to fix it',
+  ]),
+  PlanSection('Grow from it', [
+    'Write down what you would do differently next time',
+    'Keep the steady practice going, for yourself',
+    'Retake the Steadiness check in four weeks and compare',
+  ]),
+]);
+
+const steadinessItems = [
+  ['Calm', 'I stay calm when they are cold or distant.'],
+  ['No chasing', 'I don’t send extra messages when they don’t reply.'],
+  ['Short ownership', 'I own my part in a sentence or two, without long explanations.'],
+  ['Reliability', 'I do what I say I will, on time.'],
+  ['Their pace', 'I let them set the pace for hard conversations.'],
+  ['Own life', 'My mood does not depend on how they respond to me.'],
+  ['No score-keeping', 'I don’t point out how hard I have been trying.'],
+  ['Settling', 'I can calm my body down when I feel anxious.'],
+];
+
+const steadinessTips = {
+  'Calm': 'Do the 2-minute settle on the Steady tab before reacting.',
+  'No chasing': 'Run every message through "Before you send" this week.',
+  'Short ownership': 'Write your apology, then cut it in half.',
+  'Reliability': 'Add three small promises to the say/do tracker and keep them.',
+  'Their pace': 'Say once "I’m ready when you are", then wait.',
+  'Own life': 'Plan one thing this week you would enjoy on your own.',
+  'No score-keeping': 'Read "Three fix-it mistakes" on the Steady tab.',
+  'Settling': 'Practice the breathing settle daily, even when calm.',
+};
