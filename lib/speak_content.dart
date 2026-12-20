@@ -156,6 +156,14 @@ const swapList = [
   ['I kind of think…', 'I think…'],
   ['nice', 'kind, thoughtful, pleasant, generous'],
   ['interesting', 'surprising, useful, unusual, thought-provoking'],
+  ['sorry to bother you', 'thanks for your time'],
+  ['I\'ll try', 'I\'ll make it happen (only if you will)'],
+  ['no problem', 'happy to help'],
+  ['this is bad', 'this needs work'],
+  ['you\'re wrong', 'I see it differently'],
+  ['I don\'t know', 'I\'ll find out'],
+  ['can you…?', 'would you be able to…?'],
+  ['I hope', 'I\'m confident (when you are)'],
 ];
 
 const words = [

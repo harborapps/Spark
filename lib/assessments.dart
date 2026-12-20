@@ -138,6 +138,28 @@ const speakingTips = {
   'Enjoyment': 'Pick topics you love on the Talk tab and record yourself once.',
 };
 
+const paceItems = [
+  ['Balance', 'I give about as much effort as I get back early on.'],
+  ['One follow-up', 'If a chat stalls, I send one follow-up at most, then wait.'],
+  ['Own life', 'I keep my own plans and hobbies when I like someone.'],
+  ['Honest read', 'I judge interest by what people do, not what I hope.'],
+  ['Say the need', 'When I feel distant, I say so instead of going cold.'],
+  ['Real me', 'I share my real opinions, even when they differ.'],
+  ['Clear asks', 'When I am unsure, I ask them out clearly instead of guessing.'],
+  ['Standards', 'I know my green flags and don’t settle for being kept guessing.'],
+];
+
+const paceTips = {
+  'Balance': 'Read "Match their effort early" in the Pace and investment module.',
+  'One follow-up': 'Send one light follow-up, then leave it for a week.',
+  'Own life': 'Book one plan this week that has nothing to do with them.',
+  'Honest read': 'List what they actually do over two weeks, not what they say.',
+  'Say the need': 'Write the need in one sentence and say that instead of going cold.',
+  'Real me': 'Disagree once this week, kindly and out loud.',
+  'Clear asks': 'Turn your next "we should hang out" into a day, time and place.',
+  'Standards': 'Write your five green flags and keep them somewhere you see.',
+};
+
 const selfAssessments = [
   SelfAssessment('sa_social', 'People', 'Social life',
       'Friends, regulars, invitations and support.', _rateIntro, socialItems,
@@ -145,6 +167,9 @@ const selfAssessments = [
   SelfAssessment('sa_confidence', 'People', 'Confidence',
       'Self-trust, rejection, speaking up and asking for what you want.',
       _rateIntro, confidenceItems, confidenceTips, 'sa_confidence_hist'),
+  SelfAssessment('sa_pace', 'People', 'Am I over-investing?',
+      'Effort balance, chasing, keeping your own life and reading interest honestly.',
+      _rateIntro, paceItems, paceTips, 'sa_pace_hist'),
   SelfAssessment('sa_life', 'Reset', 'Life check',
       'Sleep, body, money, work, home, friends, mood, direction and admin.',
       _rateIntro, lifeCheck, lifeCheckTips, 'reset_life_hist'),

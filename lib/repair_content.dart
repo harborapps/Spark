@@ -214,6 +214,41 @@ const reconnectPlans = [
       'Day 7: Run a weekly check-in and talk about what changed this week',
     ]),
   ]),
+  ResetPlan('rp_24days', '24 days of us',
+      'A small shared moment every day for 24 days, like an advent calendar for your relationship. Works any month.', [
+    PlanSection('Week 1', [
+      'Day 1: Write each other a short note and swap',
+      'Day 2: Cook a meal together from scratch',
+      'Day 3: Go for a walk with phones left at home',
+      'Day 4: Each share your favorite memory of the two of you',
+      'Day 5: Watch a movie one of you loved as a kid',
+      'Day 6: Plan a small trip or day out, even if it is months away',
+    ]),
+    PlanSection('Week 2', [
+      'Day 7: Breakfast in bed for one of you',
+      'Day 8: Ask "What made you feel close to me lately?"',
+      'Day 9: Try something neither of you has done before',
+      'Day 10: Make a playlist of songs that remind you of each other',
+      'Day 11: A no-screens evening with a game or cards',
+      'Day 12: Tell them three specific things you appreciate',
+    ]),
+    PlanSection('Week 3', [
+      'Day 13: Recreate your first date, or your best one',
+      'Day 14: Ask "What can I take off your plate this week?" and do it',
+      'Day 15: Look through old photos together',
+      'Day 16: Each pick a small surprise under a set budget',
+      'Day 17: Go somewhere with a view',
+      'Day 18: Share one dream you have not said out loud',
+    ]),
+    PlanSection('Week 4', [
+      'Day 19: Do a chore they usually do, without being asked',
+      'Day 20: Dance in the kitchen to one song',
+      'Day 21: Ask "Do you still feel loved by me?" and just listen',
+      'Day 22: Plan next month\'s date nights together',
+      'Day 23: Write a letter about what you love about them right now',
+      'Day 24: Celebrate finishing: pick your favorite day and do it again',
+    ]),
+  ]),
 ];
 
 const reconnectIdeas = [

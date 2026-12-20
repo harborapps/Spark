@@ -162,6 +162,46 @@ const resetPlans = [
       'Five minutes of writing before bed',
     ]),
   ]),
+  ResetPlan('identity', 'One-day identity reset',
+      'A single day to see clearly why you are stuck and decide who you are becoming. Morning digs, daytime check-ins, evening plan.', [
+    PlanSection('Morning: dig deep', [
+      'Write what you have learned to put up with: the dull, constant frustrations',
+      'Write what you complain about but never fix',
+      'Anti-vision: describe an average day five years from now if nothing changes',
+      'Vision: describe an ordinary day three years from now in the life you want',
+      'Write one thing the future you does every week, and do it this week',
+    ]),
+    PlanSection('During the day', [
+      'Set three reminders to ask: what am I avoiding right now?',
+      'Ask: if someone watched my day on camera, what would they say I want?',
+      'Ask: when did I last feel really alive, and what was I doing?',
+    ]),
+    PlanSection('Evening: put it together', [
+      'Write in one sentence why you have really been stuck',
+      'Name the pattern you are up against, like a villain in a story',
+      'Set a 1-year goal (the main mission) and a 1-month project (the next boss fight)',
+      'Write two or three rules you will live by while you work on it',
+      'Block time tomorrow for three things the new you would do without debate',
+    ]),
+  ]),
+  ResetPlan('last31', 'The last 31 days of the year',
+      'One afternoon to plan a strong finish to the year, so January starts with momentum instead of a promise.', [
+    PlanSection('Set the targets', [
+      'Write three things you want done by December 31',
+      'Pick two or three small, realistic body goals (bed by 11:30, walk daily, more water)',
+      'Decide how you will protect your mind: less drama, better feeds, daily reading',
+      'Write one thing that would make you proud of your work by year end',
+    ]),
+    PlanSection('Live a little', [
+      'Plan a few things you will actually enjoy: dinners, friends, a day outside',
+      'Book one of them on the calendar now',
+    ]),
+    PlanSection('Leave things behind', [
+      'Write the habits and inputs you are leaving in this year',
+      'Take a photo and write a note today; compare on December 31',
+      'Write a letter to yourself for next December',
+    ]),
+  ]),
 ];
 
 // ---------- Check-ups ----------
@@ -238,4 +278,130 @@ const reflectionPrompts = [
   'Where did I feel most like myself this week?',
   'What do I want more of before the year ends?',
   'What am I done with?',
+];
+
+// ---------- Instead of scrolling ----------
+
+/// Mood -> things to do instead of picking up your phone.
+const scrollSwaps = {
+  'Anxious': [
+    'Write down what is actually bothering you, in one sentence',
+    'Walk around the block without your phone',
+    'Take a hot shower and reset',
+    'Breathe out longer than you breathe in for two minutes',
+    'Tidy one small surface',
+    'Text a friend instead of scrolling',
+    'Brain-dump tomorrow\'s to-do list',
+    'Step outside and look at the sky for five minutes',
+  ],
+  'Bored': [
+    'Learn one new recipe',
+    'Read 10 pages of any book',
+    'Clear out 50 old photos',
+    'Rearrange one corner of your room',
+    'Write a letter you will never send',
+    'Learn 10 words of a new language',
+    'Sketch whatever is in front of you',
+    'Fix something you have been ignoring',
+    'Plan a solo outing for this weekend',
+  ],
+  'Tired': [
+    'Go to bed 30 minutes earlier',
+    'Lie down with music and your eyes closed',
+    'Put your phone in another room',
+    'Read something on paper',
+    'Lay out tomorrow\'s clothes',
+    'Take a 20-minute nap with an alarm',
+    'Write three things that went right today',
+    'Dim the lights an hour before bed',
+  ],
+  'Lonely': [
+    'Call someone instead of texting',
+    'Go somewhere with people around: a café, library or gym',
+    'Reply to the message you have been ignoring',
+    'Look up a class or group you could join this month',
+    'Write to someone you have lost touch with',
+    'Cook for someone',
+    'Plan a coffee with an old friend',
+    'Tell someone you are proud of them',
+  ],
+  'Restless': [
+    'Do 10 push-ups, then 10 more',
+    'Go for a brisk 20-minute walk',
+    'Clean the kitchen for 10 minutes on a timer',
+    'Do the task you keep avoiding for five minutes',
+    'Stretch for 10 minutes',
+    'Work on your side project for 30 minutes',
+  ],
+  'Want to grow': [
+    'Write your goals for next year',
+    'Practice one skill for 30 minutes',
+    'Read about something you are curious about',
+    'Plan your perfect ordinary day',
+    'Write who you want to be a year from now',
+    'Delete one app you do not need',
+    'Watch one long talk instead of short videos',
+    'Write a note to your future self',
+  ],
+};
+
+// ---------- 90-day notebook ----------
+
+const notebookIntro =
+    'A private 90-day notebook. Start with an honest audit, write a line each day, '
+    'check in every 15 days, and compare where you end up with where you started. '
+    'Everything stays on this phone.';
+
+/// The opening audit: three honest questions, no blame.
+const notebookAudit = [
+  ['Where am I right now?', 'The honest version: money, health, emotions, what you actually do each day, and what you do just to feel busy.'],
+  ['Where should I be?', 'The life you know you are capable of: your routine, your income, your health, how disciplined you want to be.'],
+  ['How did I get here?', 'The decisions, patterns and excuses that led here, without blaming anyone but yourself.'],
+];
+
+class NotebookPhase {
+  final String title;
+  final String focus;
+  final List<String> tasks;
+  const NotebookPhase(this.title, this.focus, this.tasks);
+}
+
+const notebookPhases = [
+  NotebookPhase('Month 1: Cut', 'Remove what holds you back.', [
+    'Cut back social media to a set time',
+    'Drop one bad habit completely',
+    'Step back from one draining person or group',
+    'Wake up at the same time every day',
+    'Finish at least one important task every day',
+  ]),
+  NotebookPhase('Month 2: Foundation', 'Become someone you can count on.', [
+    'Set a simple morning routine',
+    'Set a simple evening routine',
+    'Pick 3 daily non-negotiables and track them',
+    'Follow the plan without bargaining with yourself',
+  ]),
+  NotebookPhase('Month 3: Raise the bar', 'Set clear standards and stretch.', [
+    'Set a clear money goal',
+    'Set a clear work or skill goal',
+    'Set a personal growth goal',
+    'Take on one new responsibility',
+    'Add one harder habit',
+  ]),
+];
+
+/// Every 15 days.
+const notebookCheckIn = [
+  'What have I done in the last 15 days to get closer to the life I want?',
+  'What still holds me back?',
+  'What will I change starting tomorrow?',
+];
+
+const notebookDailyPrompts = [
+  'What did I do today that the future me would thank me for?',
+  'Where did I keep my word to myself today?',
+  'What pulled me off track, and what will I do differently?',
+  'What am I avoiding?',
+  'One honest sentence about today.',
+  'What small win can I count today?',
+  'Who did I want to be today, and was I?',
 ];

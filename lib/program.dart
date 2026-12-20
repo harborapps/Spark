@@ -14,6 +14,7 @@ import 'quiz.dart';
 import 'assessments.dart';
 import 'progress.dart';
 import 'quiz_content.dart';
+import 'people_tools.dart';
 import 'scroll_tabs.dart';
 
 /// Shows a random Spark idea from [where] in a bottom sheet, with Copy and Another.
@@ -855,6 +856,9 @@ class _ProgramPageState extends State<ProgramPage> {
       ]);
 
   Widget _learn() => _page([
+        _heading('Rank it'),
+        ...peopleToolCards(context, _p!, () => setState(() {})),
+        const SizedBox(height: 12),
         ..._course(),
         const SizedBox(height: 12),
         _heading('Videos'),

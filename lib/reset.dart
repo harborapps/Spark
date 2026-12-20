@@ -13,6 +13,7 @@ import 'progress.dart';
 import 'quiz.dart';
 import 'quiz_content.dart';
 import 'reset_content.dart';
+import 'notebook.dart';
 import 'scroll_tabs.dart';
 
 String _dayKey(DateTime d) {
@@ -37,7 +38,7 @@ class _ResetPageState extends State<ResetPage> {
   final _audit = List.generate(3, (_) => TextEditingController());
   String _auditDay = '';
 
-  static const _tabs = ['Today', 'Course', 'Plans', 'Test'];
+  static const _tabs = ['Today', 'Notebook', 'Course', 'Plans', 'Test'];
 
   @override
   void initState() {
@@ -308,6 +309,8 @@ class _ResetPageState extends State<ResetPage> {
             ],
           ),
         ),
+      _heading('Instead of scrolling'),
+      _scrollCard(),
       const SizedBox(height: 12),
       OutlinedButton.icon(
         style: OutlinedButton.styleFrom(minimumSize: const Size.fromHeight(48)),
@@ -317,6 +320,51 @@ class _ResetPageState extends State<ResetPage> {
         label: const Text('Spark me a small win'),
       ),
       ..._honest(),
+    ]);
+  }
+
+  String _mood = scrollSwaps.keys.first;
+  int _swap = 0;
+
+  Widget _scrollCard() {
+    final scheme = Theme.of(context).colorScheme;
+    final list = scrollSwaps[_mood]!;
+    return _card([
+      const Text('Reaching for your phone? Pick how you feel and get one thing to do instead.'),
+      const SizedBox(height: 10),
+      Wrap(spacing: 8, runSpacing: 8, children: [
+        for (final m in scrollSwaps.keys)
+          ChoiceChip(
+            label: Text(m),
+            selected: m == _mood,
+            onSelected: (_) => setState(() {
+              _mood = m;
+              _swap = _rng.nextInt(scrollSwaps[m]!.length);
+            }),
+          ),
+      ]),
+      const SizedBox(height: 12),
+      Container(
+        width: double.infinity,
+        padding: const EdgeInsets.all(14),
+        decoration: BoxDecoration(
+            color: scheme.primaryContainer, borderRadius: BorderRadius.circular(12)),
+        child: Text(list[_swap % list.length],
+            style: TextStyle(
+                fontSize: 17, fontWeight: FontWeight.w600, color: scheme.onPrimaryContainer)),
+      ),
+      Align(
+        alignment: Alignment.centerRight,
+        child: TextButton.icon(
+          onPressed: () => setState(() {
+            var n = _rng.nextInt(list.length);
+            if (list.length > 1 && n == _swap % list.length) n = (n + 1) % list.length;
+            _swap = n;
+          }),
+          icon: const Icon(Icons.refresh),
+          label: const Text('Another'),
+        ),
+      ),
     ]);
   }
 
@@ -555,6 +603,7 @@ class _ResetPageState extends State<ResetPage> {
             ? const Center(child: CircularProgressIndicator())
             : TabBarView(children: [
                 _todayTab(),
+                NotebookTab(prefs: _p!),
                 _courseTab(),
                 _plansTab(),
                 _quizTab(),
