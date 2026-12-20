@@ -11,8 +11,7 @@ import 'progress.dart';
 import 'quiz.dart';
 import 'quiz_content.dart';
 import 'repair_content.dart';
-import 'reset.dart' show PlanPage;
-import 'reset_content.dart' show ResetPlan;
+import 'plans.dart' show PlanPage, ResetPlan;
 import 'scroll_tabs.dart';
 import 'steady.dart';
 

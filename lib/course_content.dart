@@ -68,31 +68,11 @@ const modules = [
   Module('pace', 'Pace and investment',
       'Matching effort, the truth about sign lists, reply pace, protest behavior, learning someone and the green flags worth waiting for.',
       ['pace'], 'm_pace'),
+  Module('r_presence', 'Presence and small things',
+      'The everyday habits people notice, and the thoughtful gestures that make you easy to be around.',
+      ['r_presence'], 'm_presence'),
 ];
 
-const resetModules = [
-  Module("r_routine", "Daily discipline",
-      "A simple daily loop that makes discipline feel rewarding instead of forced.",
-      ["r_routine"], "r_routine"),
-  Module("r_reset", "Hard resets",
-      "How to start over cleanly: audit, subtract, change your space, and recover from burnout.",
-      ["r_reset"], "r_reset"),
-  Module("r_rewire", "Habits and identity",
-      "Change old patterns, guard what goes into your head, and build a self-image on evidence.",
-      ["r_rewire"], "r_rewire"),
-  Module("r_direction", "Finding direction",
-      "Figure out what you want through small experiments, then turn it into goals and systems.",
-      ["r_direction"], "r_direction"),
-  Module("r_tools", "Thinking tools",
-      "Short rules of thumb for problems, priorities, worry and decisions.",
-      ["r_tools"], "r_tools"),
-  Module("r_presence", "Presence and small things",
-      "The everyday habits people notice, and the thoughtful gestures that make you easy to be around.",
-      ["r_presence"], "r_presence"),
-  Module("r_life", "Money basics",
-      "Pay yourself first, get one paycheck ahead, cut one expense and know what your life really costs.",
-      ["r_life"], "r_life"),
-];
 
 const repairModules = [
   Module("rp_self", "Your side of it",
@@ -518,7 +498,9 @@ const lessons = [
           'Set one goal for the year in a few areas of life: body, work or money, friends, mind, purpose. Keep them small enough to measure. '
           'Once a week, ask: did my calendar match my values? Adjust next week, not your whole life.',
       'Write your top 3 values and one goal for the next 90 days.'),
-  // ---------- Reset course (Reset tab) ----------
+  // ---------- Former Reset course. The Reset tab moved to Shell; these
+  // lessons stay in the list only so saved progress (stored by position) stays
+  // valid. Only the r_presence lessons are still shown (People tab). ----------
   Lesson("r_routine", "Win the first hour",
       "Keep your phone away for the first 30 to 60 minutes after you wake. Drink water, move for 10 minutes, and let your first win of the day come from you, not a screen.",
       "The first thing you do sets the tone. Starting with messages, news or social media hands your attention to other people before you have chosen anything. Start small: 30 phone-free minutes, then build to an hour. Fill it with water, light movement, daylight and one useful task. Put the phone on a charger outside your bedroom and use a cheap alarm clock so the habit takes no willpower.",

@@ -1,5 +1,5 @@
 // Content for the Repair tab. Every line is original.
-import 'reset_content.dart' show ResetPlan, PlanSection;
+import 'plans.dart' show ResetPlan, PlanSection;
 
 class Script {
   final String group;

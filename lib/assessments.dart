@@ -2,11 +2,10 @@
 // with per-item scores so progress can be compared over time.
 import 'repair_content.dart'
     show relationshipCheck, relationshipTips, steadinessItems, steadinessTips;
-import 'reset_content.dart' show lifeCheck, lifeCheckTips;
 
 class SelfAssessment {
   final String id;
-  final String section; // People, Reset, Repair, Speak
+  final String section; // People, Repair, Speak
   final String title;
   final String blurb;
   final String intro;
@@ -58,11 +57,11 @@ const confidenceItems = [
 ];
 
 const confidenceTips = {
-  'Promises': 'Make one small promise a day and keep it (Reset course).',
+  'Promises': 'Make one small promise a day and keep it.',
   'Saying no': 'Keep your next no to one sentence.',
   'Rejection': 'Read "Doubts that hold you back" and treat a no as information.',
   'Speaking up': 'Try the groups lesson in the Speak course.',
-  'Self-care': 'Pick the habit people notice that you do least (Reset course).',
+  'Self-care': 'Pick the habit people notice that you do least.',
   'Alone': 'Plan one solo outing you would genuinely enjoy.',
   'Asking': 'Use feeling, need, request once this week (Repair scripts).',
   'Approval': 'Write a proof list of things you did well this month.',
@@ -170,12 +169,6 @@ const selfAssessments = [
   SelfAssessment('sa_pace', 'People', 'Am I over-investing?',
       'Effort balance, chasing, keeping your own life and reading interest honestly.',
       _rateIntro, paceItems, paceTips, 'sa_pace_hist'),
-  SelfAssessment('sa_life', 'Reset', 'Life check',
-      'Sleep, body, money, work, home, friends, mood, direction and admin.',
-      _rateIntro, lifeCheck, lifeCheckTips, 'reset_life_hist'),
-  SelfAssessment('sa_discipline', 'Reset', 'Discipline',
-      'Mornings, priorities, planning, bouncing back and movement.', _rateIntro,
-      disciplineItems, disciplineTips, 'sa_discipline_hist'),
   SelfAssessment('sa_relationship', 'Repair', 'Relationship check',
       'Feeling heard, trust, fair fights, closeness and support.', _rateIntro,
       relationshipCheck, relationshipTips, 'repair_check_hist'),

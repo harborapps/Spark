@@ -8,7 +8,7 @@ import 'course.dart';
 import 'course_content.dart';
 import 'quiz.dart';
 import 'quiz_content.dart';
-import 'reset.dart' show RatingCheckPage;
+import 'plans.dart' show RatingCheckPage;
 
 // ---------- data helpers ----------
 
@@ -312,7 +312,6 @@ final _sections = [
   _Section('People', Icons.groups_outlined,
       (q) => !q.id.startsWith('r_') && !q.id.startsWith('rp_') && !q.id.startsWith('sp_'),
       modules),
-  _Section('Reset', Icons.restart_alt, (q) => q.id.startsWith('r_'), resetModules),
   _Section('Repair', Icons.healing_outlined, (q) => q.id.startsWith('rp_'), repairModules),
   _Section('Speak', Icons.record_voice_over_outlined, (q) => q.id.startsWith('sp_'),
       speakModules),
@@ -400,7 +399,6 @@ class _ProgressPageState extends State<ProgressPage> {
     }
     allAttempts.sort((a, b) => a.when.compareTo(b.when));
     final done = (p.getStringList(lessonsDoneKey) ?? const <String>[]).toSet();
-    final resetDays = _days(p, 'reset_full_days');
     final speakDays = _days(p, 'speak_full_days');
 
     final shown = _filter == 'All'
@@ -439,27 +437,6 @@ class _ProgressPageState extends State<ProgressPage> {
                       prefs: p,
                       showSection: _filter == 'All',
                       onChanged: () => setState(() {})),
-              if (_filter == 'All' || _filter == 'Reset')
-                Builder(builder: (_) {
-                  final e = (p.getStringList('reset_energy_hist') ?? const <String>[])
-                      .map((r) => r.split('|'))
-                      .where((x) => x.length > 1)
-                      .toList();
-                  if (e.isEmpty) return const SizedBox.shrink();
-                  final vals = [for (final x in e) (int.tryParse(x[1]) ?? 0) / 7];
-                  return _card([
-                    const Text('Reset · Energy check',
-                        style: TextStyle(fontSize: 17, fontWeight: FontWeight.w700)),
-                    const SizedBox(height: 4),
-                    Text(
-                        'Latest: ${e.last[1]} of 7 signs of running on empty. Lower is better.',
-                        style: TextStyle(fontSize: 13, color: scheme.onSurfaceVariant)),
-                    if (vals.length > 1) ...[
-                      const SizedBox(height: 8),
-                      Sparkline(vals.length > 12 ? vals.sublist(vals.length - 12) : vals),
-                    ],
-                  ]);
-                }),
 
               // Quizzes
               _heading('Quiz scores'),
@@ -533,13 +510,10 @@ class _ProgressPageState extends State<ProgressPage> {
               ]),
 
               // Habits
-              if (_filter == 'All' || _filter == 'Reset' || _filter == 'Speak') ...[
+              if (_filter == 'All' || _filter == 'Speak') ...[
                 _heading('Habits, last 30 days'),
                 _card([
-                  if (_filter != 'Speak')
-                    _habitRow('Reset daily routine', _daysInLast(resetDays, 30)),
-                  if (_filter != 'Reset')
-                    _habitRow('Speak drills', _daysInLast(speakDays, 30)),
+                  _habitRow('Speak drills', _daysInLast(speakDays, 30)),
                 ]),
               ],
 

@@ -7,7 +7,7 @@ import 'package:flutter/material.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'repair_content.dart';
-import 'reset_content.dart' show ResetPlan;
+import 'plans.dart' show ResetPlan;
 
 const _practiceKey = 'repair_steady_log'; // {"2026-12-19": [0,2,4], ...}
 const _sayDoKey = 'repair_saydo'; // [{"t":..,"c":iso,"s":"open|kept|missed","r":iso}]

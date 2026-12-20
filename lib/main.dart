@@ -9,7 +9,6 @@ import 'other_apps.dart';
 import 'program.dart';
 import 'progress.dart';
 import 'repair.dart';
-import 'reset.dart';
 import 'speak.dart';
 import 'scroll_tabs.dart';
 import 'splash.dart';
@@ -68,7 +67,7 @@ class _RootState extends State<Root> {
   }
 }
 
-/// Bottom navigation: random Ideas, the People program, Reset, Repair and Speak.
+/// Bottom navigation: random Ideas, the People program, Repair and Speak.
 class MainNav extends StatefulWidget {
   const MainNav({super.key});
   @override
@@ -82,7 +81,7 @@ class _MainNavState extends State<MainNav> {
   void initState() {
     super.initState();
     SharedPreferences.getInstance().then((p) {
-      final i = (p.getInt('nav') ?? 0).clamp(0, 4);
+      final i = (p.getInt('nav2') ?? 0).clamp(0, 3);
       if (mounted && i != _index) setState(() => _index = i);
     });
   }
@@ -92,13 +91,13 @@ class _MainNavState extends State<MainNav> {
     return Scaffold(
       body: IndexedStack(
         index: _index,
-        children: const [HomePage(), ProgramPage(), ResetPage(), RepairPage(), SpeakPage()],
+        children: const [HomePage(), ProgramPage(), RepairPage(), SpeakPage()],
       ),
       bottomNavigationBar: NavigationBar(
         selectedIndex: _index,
         onDestinationSelected: (i) {
           setState(() => _index = i);
-          SharedPreferences.getInstance().then((p) => p.setInt('nav', i));
+          SharedPreferences.getInstance().then((p) => p.setInt('nav2', i));
         },
         destinations: const [
           NavigationDestination(
@@ -109,10 +108,6 @@ class _MainNavState extends State<MainNav> {
               icon: Icon(Icons.flag_outlined),
               selectedIcon: Icon(Icons.flag),
               label: 'People'),
-          NavigationDestination(
-              icon: Icon(Icons.restart_alt),
-              selectedIcon: Icon(Icons.restart_alt),
-              label: 'Reset'),
           NavigationDestination(
               icon: Icon(Icons.healing_outlined),
               selectedIcon: Icon(Icons.healing),
@@ -478,13 +473,13 @@ class _HomePageState extends State<HomePage> {
         content: SingleChildScrollView(
           child: Column(mainAxisSize: MainAxisSize.min, children: [
             Text(
-          'Five sections, each in the bar at the bottom:\n\n'
+          'Four sections, each in the bar at the bottom:\n\n'
           '• Ideas: random hooks, small self-improvement actions and creative prompts. Ideas never repeat until you have seen the whole set.\n'
           '• People: a 12-week plan for a social life worth joining, plus a course.\n'
-          '• Reset: a daily routine, reset plans and a discipline course.\n'
           '• Repair: scripts, steps and a course for repairing relationships.\n'
           '• Speak: drills, timed talks and a course for speaking clearly.\n\n'
           'Each section ends with a Test tab: honest self-checks and quizzes. Tap the chart icon at the top to see your progress over time.\n\n'
+          'Self-improvement tools (daily routines, reset plans, the 90-day program and journaling) live in our app Shell. Find it under Try our other apps.\n\n'
           'Everything stays on this device. No account, no tracking.\n\n'
           '${allIdeas.length} ideas in total.',
         ),

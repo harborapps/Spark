@@ -14,8 +14,7 @@ A 12-week program for building a sober, social life worth joining: daily foundat
 
 ## December 2026 additions
 
-- **Reset > Notebook:** a private 90-day notebook. Opening honest audit, a daily entry with rotating prompts, monthly focus tasks (Cut, Foundation, Raise the bar), a check-in every 15 days and a day-90 review next to where you started.
-- **Reset > Today:** "Instead of scrolling" picker by mood. New plans: one-day identity reset and the last 31 days of the year. New Money basics module, plus lessons on learning so it sticks, letting go, and writing to your future self.
+- **Reset moved to Shell.** Spark now focuses on people and learning: Ideas, People, Repair and Speak. Self-improvement tools (routines, reset plans, the 90-day program and journaling) live in Shell. The Presence and small things module moved into People.
 - **People > Learn:** "Rank it" tier games (dating moves by game theory, social habits, psychology myths) and a dating-terms glossary. New Pace and investment module, a nice-guy habits lesson and an "Am I over-investing?" self-check.
 - **Repair:** Feeling safe together module (six unsafe patterns, four ground rules, emotional blackmail and how to answer it) and a "24 days of us" plan.
 - **Speak:** Direct, not harsh module and more word swaps. More conversation prompts in Ideas.
