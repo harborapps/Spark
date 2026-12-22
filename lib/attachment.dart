@@ -126,7 +126,7 @@ class _AttachmentPageState extends State<AttachmentPage> {
         nv++;
       }
     }
-    return (na == 0 ? 0 : a / na, nv == 0 ? 0 : v / nv);
+    return (na == 0 ? 0.0 : a / na, nv == 0 ? 0.0 : v / nv);
   }
 
   Future<void> _finish() async {
