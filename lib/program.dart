@@ -14,6 +14,7 @@ import 'quiz.dart';
 import 'assessments.dart';
 import 'progress.dart';
 import 'quiz_content.dart';
+import 'attachment.dart';
 import 'people_tools.dart';
 import 'scroll_tabs.dart';
 
@@ -317,6 +318,7 @@ class _ProgramPageState extends State<ProgramPage> {
     final scheme = Theme.of(context).colorScheme;
     return _page([
       ...selfCheckBlock(context, 'People', _p!, () => setState(() {})),
+      attachmentCheckCard(context, _p!, () => setState(() {})),
       _para('Four answers per question; the wrong ones are usually the opposite of the right one. Each quiz can be taken once a day. Questions and answers shuffle every time, and every score is saved so you can compare.'),
       for (final q in quizSets.where((q) => !q.id.startsWith('r_') && !q.id.startsWith('rp_') && !q.id.startsWith('sp_')))
         Builder(builder: (ctx) {

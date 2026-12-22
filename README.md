@@ -16,6 +16,7 @@ A 12-week program for building a sober, social life worth joining: daily foundat
 
 - **Reset moved to Shell.** Spark now focuses on people and learning: Ideas, People, Repair and Speak. Self-improvement tools (routines, reset plans, the 90-day program and journaling) live in Shell. The Presence and small things module moved into People.
 - **People > Learn:** "Rank it" tier games (dating moves by game theory, social habits, psychology myths) and a dating-terms glossary. New Pace and investment module, a nice-guy habits lesson and an "Am I over-investing?" self-check.
+- **People (Dec 21):** Attachment patterns check on the Test tab (anxious and avoidant scales, saved history, not a diagnosis), an Attachment and overthinking module, and lessons on moving past just friends and situationship clarity.
 - **Repair:** Feeling safe together module (six unsafe patterns, four ground rules, emotional blackmail and how to answer it) and a "24 days of us" plan.
 - **Speak:** Direct, not harsh module and more word swaps. More conversation prompts in Ideas.
 

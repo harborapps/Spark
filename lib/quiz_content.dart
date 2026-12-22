@@ -910,4 +910,14 @@ const quizSets = [
     QuizQ("\"You're wrong\" becomes…", "\"I see it differently\"", ["\"You're an idiot\"", "\"Whatever\"", "\"Fine\""], "Talk about the issue, not the person."),
     QuizQ("Why ask directly instead of hinting?", "It respects both people and avoids resentment", ["Hints are rude", "Direct asks always get a yes", "It makes you look important"], "Hints rarely work."),
   ]),
+  QuizSet("m_attach", "Attachment and overthinking", -1, [
+    QuizQ("Attachment styles are best described as…", "Learned patterns that can change over time", ["Fixed personality types", "Medical diagnoses", "Signs of weakness"], "Most people shift with awareness and steady relationships."),
+    QuizQ("A reply is slow and you start spiraling. A good first move?", "Name the spiral and do something physical before deciding anything", ["Send several more messages", "Call until they answer", "Check their socials"], "Don't act on the panic."),
+    QuizQ("What's the simplest explanation for a slow reply, most of the time?", "They are busy", ["They are losing interest", "You did something wrong", "They are testing you"], "Start with the simple explanation."),
+    QuizQ("You need space but don't want to hurt them. What helps?", "Say you need some space and when you'll reconnect", ["Go quiet without explaining", "Start an argument", "Get very busy and hope they notice"], "Name the need, keep the connection."),
+    QuizQ("\"Earned security\" means…", "Becoming more secure later through good relationships and reflection", ["Being born secure", "Never getting hurt", "Avoiding relationships until healed"], "Security can be built."),
+    QuizQ("If easy, consistent kindness feels boring or suspicious, that's…", "Worth noticing, since it may be an old pattern", ["Proof they aren't right for you", "A sign of real chemistry", "Nothing important"], "Chasing affection can feel like love when it isn't."),
+    QuizQ("Do you need to be fully healed before dating?", "No, but keep owning and working on your patterns", ["Yes, completely", "No, a partner should fix you", "Only after years alone"], "Nobody is ever fully healed."),
+    QuizQ("When should you consider talking to a counselor?", "When anxiety or old pain keeps overwhelming you", ["Never", "Only in a crisis", "Only if a partner insists"], "Getting help is a strength."),
+  ]),
 ];

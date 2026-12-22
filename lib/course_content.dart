@@ -71,6 +71,9 @@ const modules = [
   Module('r_presence', 'Presence and small things',
       'The everyday habits people notice, and the thoughtful gestures that make you easy to be around.',
       ['r_presence'], 'm_presence'),
+  Module('attach', 'Attachment and overthinking',
+      'Where your patterns come from, the anxious loop when they go quiet, the avoidant pull, and how to become more secure.',
+      ['attach'], 'm_attach'),
 ];
 
 
@@ -1064,4 +1067,34 @@ const lessons = [
       "\"It would be nice if someone helped more\" invites nothing. \"Could you handle dinner on Tuesdays?\" is clear. State what you need, why it matters in one sentence, and accept that they might say no. Asking directly respects both of you and saves weeks of quiet resentment.",
       "Turn one hint you've been dropping into a clear request."),
 
+  // ---------- People: more pace lessons (Dec 21) ----------
+  Lesson("pace", "Moving past just friends",
+      "If you want more than friendship, you have to stop acting only like a friend, and at some point say it. Then respect the answer.",
+      "Friendship energy all the time tells them that's what this is. Add a little flirting and specific compliments. Stop asking them for advice about other people you date; nothing says \"just friends\" louder. Make one-on-one plans that could be a date: dinner, a drive, a drink, not only group hangouts. Then ask them out clearly or tell them how you feel. Worst case you get an answer and can move on; best case it's mutual. You can't love someone into loving you back, so if they say no, take it with dignity and give yourself some distance if you need it.",
+      "If there's someone you've been quietly hoping about, plan one one-on-one hangout and decide when you'll say something."),
+  Lesson("pace", "Situationship clarity",
+      "If someone is close in private but distant in public, or dodges \"what are you two?\", it's time to ask plainly what this is and decide what you need.",
+      "Mixed signals are painful because hope keeps you waiting. Signs it's time to talk: they hold your hand in the dark but not in the light, they avoid labels, plans stay vague, or you feel like a secret. Ask calmly and without pressure: \"I like what we have, and I'd like to know where this is going.\" Their answer, or their dodging, tells you what you need. Then decide based on what you want, not on what you're afraid to lose.",
+      "Write down what you actually want from this connection, in one sentence, before you ask them anything."),
+  // ---------- People: attachment and overthinking ----------
+  Lesson("attach", "Where your patterns come from",
+      "How you act when you get close to someone often comes from what you learned early: keeping the peace, watching moods, or pulling away to stay safe.",
+      "Attachment research describes three broad styles. Secure people are mostly comfortable with closeness and with space. Anxious-leaning people fear losing connection and look for reassurance. Avoidant-leaning people feel crowded by closeness and handle things alone. Some people swing between both. These are habits learned to stay safe, not flaws, and they are not fixed. Most people shift over time, especially with self-awareness and steady relationships.",
+      "Take the Attachment patterns check on the Test tab and read the result without judging yourself."),
+  Lesson("attach", "When they go quiet",
+      "A slow reply can set off a spiral: what did I do, are they losing interest? Notice the loop, assume they may just be busy, and don't act on the panic.",
+      "Distance triggers questions, and questions feed anxiety, which leads to double texting, repeated calls and overthinking every word. Break the loop: name what's happening (\"I'm spiraling\"), remind yourself of the simplest explanation, and do something with your hands or body for twenty minutes. Sit with the feeling instead of running from it; it passes faster than you expect. You can't control how someone else acts, only how you respond, and your peace shouldn't depend on their reply speed.",
+      "Next time a reply is slow, set a 20-minute timer, go do something physical, and only then decide whether anything needs saying."),
+  Lesson("attach", "The avoidant pull",
+      "If closeness makes you want to back away, notice the urge and stay a little longer than feels comfortable, then say what you need instead of disappearing.",
+      "Avoidant-leaning people often feel smothered when things get close, then go quiet, get busy or find faults. It protects you short term and hurts the relationship long term. Try naming it: \"I need a bit of space tonight, and I'll call you tomorrow.\" That keeps the connection while you take the space. Practicing small amounts of openness, like sharing one real feeling, makes closeness feel safer over time.",
+      "Share one real feeling with someone close this week, even a small one."),
+  Lesson("attach", "You don't have to be fully healed to date",
+      "Nobody is ever fully healed. Safe, consistent relationships are one of the ways people actually heal.",
+      "Waiting until you're perfectly over every past hurt can mean waiting forever. Relationships tend to bring up the parts of us that still need work, and a kind, steady partner can help you feel safe enough to work on them. Researchers call it earned security: becoming more secure later in life through good relationships and reflection. That doesn't mean handing your healing to someone else. Keep owning your patterns, talk about them honestly, and choose people who treat you with consistency and respect.",
+      "Write one pattern you want to keep working on, and one way you'd explain it to a partner."),
+  Lesson("attach", "Becoming more secure",
+      "Security is built through small habits: noticing your pattern, asking directly for what you need, and choosing people who are consistent.",
+      "Notice your pattern as it happens, without shaming yourself. Ask for what you need in plain words instead of testing or withdrawing. Choose partners and friends who are steady, not ones whose affection you have to chase; if easy kindness feels boring or suspicious, that's worth noticing. Build a life with friends, goals and routines so one person isn't your whole world. If anxiety or old pain keeps overwhelming you, a counselor can help a lot.",
+      "Pick one person in your life who is consistently kind to you, and spend time with them this week."),
 ];
