@@ -341,8 +341,8 @@ class _QuizPageState extends State<QuizPage> {
     final prev = _hist[_hist.length - 2];
     final d = (_score / total * 100).round() - (prev.score / prev.total * 100).round();
     final was = 'Last time ${prev.score}/${prev.total}, now $_score/$total';
-    if (d > 0) return '$was: up $d points.';
-    if (d < 0) return '$was: down ${-d} points.';
+    if (d > 0) return '$was: up $d point${d == 1 ? "" : "s"}.';
+    if (d < 0) return '$was: down ${-d} point${d == -1 ? "" : "s"}.';
     return '$was: same as before.';
   }
 }
